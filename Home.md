@@ -4,7 +4,7 @@
 
 [2. Дизайн проекта](https://github.com/Toreno87/quicks/wiki/UI)
 
-3. Функциональные требования
+[3. Функциональные требования](https://github.com/Toreno87/quicks/wiki/Functional-requirements)
 
 4. Процесс разработки
 
