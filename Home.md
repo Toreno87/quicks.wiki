@@ -6,6 +6,4 @@
 
 [3. Функциональные требования](https://github.com/Toreno87/quicks/wiki/Functional-requirements)
 
-4. Процесс разработки
-
-5. Дополнительно
+[4. Период разработки](https://github.com/Toreno87/quicks/wiki/Period-of-development)
